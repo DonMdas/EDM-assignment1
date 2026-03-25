@@ -1,0 +1,16 @@
+booking_id,travel_plan_id,transport_type,departure_date,return_date,details
+1,1,Flight,2024-04-21,2024-04-26,Flight Details
+2,2,Flight,2024-05-01,2024-05-06,Flight Details
+3,3,Flight,2024-05-11,2024-05-16,Flight Details
+4,4,Flight,2024-05-21,2024-05-26,Flight Details
+5,5,Flight,2024-05-31,2024-06-05,Flight Details
+6,6,Flight,2024-06-10,2024-06-15,Flight Details
+7,7,Flight,2024-06-20,2024-06-25,Flight Details
+8,8,Flight,2024-06-30,2024-07-05,Flight Details
+9,9,Flight,2024-07-10,2024-07-15,Flight Details
+10,10,Flight,2024-07-20,2024-07-25,Flight Details
+11,11,Flight,2024-07-30,2024-08-04,Flight Details
+12,12,Flight,2024-08-09,2024-08-14,Flight Details
+13,13,Flight,2024-08-19,2024-08-24,Flight Details
+14,14,Flight,2024-08-29,2024-09-03,Flight Details
+15,15,Flight,2024-09-08,2024-09-13,Flight Details

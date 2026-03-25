@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,phone_number,address
+1,John,Smith,user1@example.com,1234567890,123 Main St
+2,Jane,Doe,user2@example.com,1234567890,123 Main St
+3,Mary,Johnson,user3@example.com,1234567890,123 Main St
+4,James,Williams,user4@example.com,1234567890,123 Main St
+5,Patricia,Brown,user5@example.com,1234567890,123 Main St
+6,Robert,Jones,user6@example.com,1234567890,123 Main St
+7,Linda,Miller,user7@example.com,1234567890,123 Main St
+8,Michael,Davis,user8@example.com,1234567890,123 Main St
+9,Barbara,Garcia,user9@example.com,1234567890,123 Main St
+10,William,Wilson,user10@example.com,1234567890,123 Main St
+11,Elizabeth,Martinez,user11@example.com,1234567890,123 Main St
+12,David,Anderson,user12@example.com,1234567890,123 Main St
+13,Jennifer,Taylor,user13@example.com,1234567890,123 Main St
+14,Richard,Thomas,user14@example.com,1234567890,123 Main St
+15,Charles,Hernandez,user15@example.com,1234567890,123 Main St
+16,Unknown,Unknown,placeholder16@sptours.com,,
+17,Unknown,Unknown,placeholder17@sptours.com,,
+18,Unknown,Unknown,placeholder18@sptours.com,,
+19,Unknown,Unknown,placeholder19@sptours.com,,
+20,Unknown,Unknown,placeholder20@sptours.com,,

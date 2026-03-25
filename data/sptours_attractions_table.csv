@@ -1,0 +1,16 @@
+attraction_id,travel_plan_id,name,location,entry_fee
+1,1,Attraction1,City1,10.00
+2,2,Attraction2,City2,20.00
+3,3,Attraction3,City3,30.00
+4,4,Attraction4,City4,40.00
+5,5,Attraction5,City5,50.00
+6,6,Attraction6,City6,60.00
+7,7,Attraction7,City7,70.00
+8,8,Attraction8,City8,80.00
+9,9,Attraction9,City9,90.00
+10,10,Attraction10,City10,100.00
+11,11,Attraction11,City11,110.00
+12,12,Attraction12,City12,120.00
+13,13,Attraction13,City13,130.00
+14,14,Attraction14,City14,140.00
+15,15,Attraction15,City15,150.00

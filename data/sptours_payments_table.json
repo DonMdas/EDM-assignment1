@@ -1,0 +1,122 @@
+[
+  {
+    "payment_id": 1,
+    "travel_plan_id": 1,
+    "amount": 100.0,
+    "payment_date": "2024-04-21",
+    "payment_method": "Credit Card",
+    "payment_details": null
+  },
+  {
+    "payment_id": 2,
+    "travel_plan_id": 2,
+    "amount": 100.0,
+    "payment_date": "2024-04-22",
+    "payment_method": "Credit Card",
+    "payment_details": null
+  },
+  {
+    "payment_id": 3,
+    "travel_plan_id": 3,
+    "amount": 100.0,
+    "payment_date": "2024-04-23",
+    "payment_method": "Credit Card",
+    "payment_details": null
+  },
+  {
+    "payment_id": 4,
+    "travel_plan_id": 4,
+    "amount": 100.0,
+    "payment_date": "2024-04-24",
+    "payment_method": "Credit Card",
+    "payment_details": null
+  },
+  {
+    "payment_id": 5,
+    "travel_plan_id": 5,
+    "amount": 100.0,
+    "payment_date": "2024-04-25",
+    "payment_method": "Credit Card",
+    "payment_details": null
+  },
+  {
+    "payment_id": 6,
+    "travel_plan_id": 6,
+    "amount": 100.0,
+    "payment_date": "2024-04-26",
+    "payment_method": "Credit Card",
+    "payment_details": null
+  },
+  {
+    "payment_id": 7,
+    "travel_plan_id": 7,
+    "amount": 100.0,
+    "payment_date": "2024-04-27",
+    "payment_method": "Credit Card",
+    "payment_details": null
+  },
+  {
+    "payment_id": 8,
+    "travel_plan_id": 8,
+    "amount": 100.0,
+    "payment_date": "2024-04-28",
+    "payment_method": "Credit Card",
+    "payment_details": null
+  },
+  {
+    "payment_id": 9,
+    "travel_plan_id": 9,
+    "amount": 100.0,
+    "payment_date": "2024-04-29",
+    "payment_method": "Credit Card",
+    "payment_details": null
+  },
+  {
+    "payment_id": 10,
+    "travel_plan_id": 10,
+    "amount": 100.0,
+    "payment_date": "2024-04-30",
+    "payment_method": "Credit Card",
+    "payment_details": null
+  },
+  {
+    "payment_id": 11,
+    "travel_plan_id": 11,
+    "amount": 100.0,
+    "payment_date": "2024-05-01",
+    "payment_method": "Credit Card",
+    "payment_details": null
+  },
+  {
+    "payment_id": 12,
+    "travel_plan_id": 12,
+    "amount": 100.0,
+    "payment_date": "2024-05-02",
+    "payment_method": "Credit Card",
+    "payment_details": null
+  },
+  {
+    "payment_id": 13,
+    "travel_plan_id": 13,
+    "amount": 100.0,
+    "payment_date": "2024-05-03",
+    "payment_method": "Credit Card",
+    "payment_details": null
+  },
+  {
+    "payment_id": 14,
+    "travel_plan_id": 14,
+    "amount": 100.0,
+    "payment_date": "2024-05-04",
+    "payment_method": "Credit Card",
+    "payment_details": null
+  },
+  {
+    "payment_id": 15,
+    "travel_plan_id": 15,
+    "amount": 100.0,
+    "payment_date": "2024-05-05",
+    "payment_method": "Credit Card",
+    "payment_details": null
+  }
+]
